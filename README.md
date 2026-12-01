@@ -22,7 +22,7 @@
 
 ```ts
 const steven = {
-  role: "Delivery Lead / Lead Software Engineer @ Tanduo Technical Partners",
+  role: "Delivery Lead @ Tanduo Technical Partners",
   experience: "2+ years shipping healthcare, data and e-commerce software",
   education: "B.S. Computer Science + B.S. Mathematics, UW–Madison (3.86 GPA)",
   location: "Madison, WI · open to Madison or remote",
@@ -76,9 +76,9 @@ const steven = {
   <img src="assets/stats-impact.svg" width="100%" alt="Shipping stats: contributions in the last 12 months including private work, PRs merged and reviewed, median time to merge, and open-source sanctuary software impact" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="assets/stats-timeline.svg" width="100%" alt="Experience timeline: UW–Madison lead technician 2022–2024, Tanduo software engineer 2024–2026, Tanduo delivery lead 2026–present, Vegan Hacktivists volunteer 2026–present" />
-</p>
+</p> -->
 
 ### Projects
 
