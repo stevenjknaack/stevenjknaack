@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280" role="img" aria-label="1,678 contributions in the last 12 months, 318 PRs merged, 73 PRs reviewed">
+  <style>
+    .num { font: 700 30px "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; fill: #e53935; text-anchor: middle; }
+    .label { font: 11px "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; fill: #e0e0e0; text-anchor: middle; }
+    .head { font: 700 13px "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; fill: #e0e0e0; letter-spacing: 1px; }
+    .note { font: 11px "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; fill: #9e9e9e; }
+    .role { font: 700 11px "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; fill: #e0e0e0; }
+    .org { font: 10px "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; fill: #9e9e9e; }
+  </style>
+  <rect x="1" y="1" width="798" height="278" rx="12" fill="#000" stroke="#b71c1c" stroke-width="2"/>
+  <text x="28" y="34" class="head">SHIPPING</text><text x="100" y="78" class="num">1,678</text><text x="100" y="102" class="label">contributions · 12 mo</text><text x="300" y="78" class="num">318</text><text x="300" y="102" class="label">PRs merged</text><text x="500" y="78" class="num">73</text><text x="500" y="102" class="label">PRs reviewed</text><text x="700" y="78" class="num">39m</text><text x="700" y="102" class="label">median time to merge</text><line x1="28" y1="128" x2="772" y2="128" stroke="#1f1f1f" stroke-width="1"/><text x="28" y="158" class="head">OPEN SOURCE · SANCTUARY SOFTWARE</text><text x="772" y="158" class="note" text-anchor="end">Vegan Hacktivists · since Jan 2026</text><text x="100" y="202" class="num">307</text><text x="100" y="226" class="label">PRs merged</text><text x="300" y="202" class="num">+153k</text><text x="300" y="226" class="label">lines added</text><text x="500" y="202" class="num">−41k</text><text x="500" y="226" class="label">lines removed</text><text x="700" y="202" class="num">97%</text><text x="700" y="226" class="label">merge rate, all PRs</text><text x="400" y="262" class="note" text-anchor="middle">contributions include private work · updated 2026-12-01</text>
+</svg>

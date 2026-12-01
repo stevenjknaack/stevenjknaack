@@ -1,0 +1,30 @@
+name: Update README stat boards
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Render card
+        env:
+          # Classic personal access token with `repo` scope, so private PRs are counted.
+          GH_TOKEN: ${{ secrets.STATS_TOKEN }}
+        run: python scripts/stats_card.py "${{ github.repository_owner }}"
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-impact.svg assets/stats-timeline.svg
+          git diff --cached --quiet || git commit -m "Update README stat boards"
+          git push
