@@ -1,15 +1,14 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:000000,60:7f0000,100:b71c1c&text=Steven%20Knaack&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=no%20cages.%20no%20bosses.%20no%20borders.&descAlignY=58&descSize=18" width="100%" alt="Steven Knaack banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:000000,60:7f0000,100:b71c1c&text=Steven%20Knaack&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=building%20a%20kinder%20world%20for%20animals&descAlignY=58&descSize=18" width="100%" alt="Steven Knaack banner" />
 
 <p align="center">
   <a href="https://github.com/stevenjknaack">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=E53935&center=true&vCenter=true&width=600&lines=Abolish+animal+agriculture;They+are+someone+not+something;Until+every+cage+is+empty" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=E53935&center=true&vCenter=true&width=600&lines=Code+for+compassion;They+are+someone+not+something;Building+tools+for+animal+advocates" alt="Typing intro" />
   </a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/ANIMAL-LIBERATION-b71c1c?style=for-the-badge&labelColor=000000" alt="Animal liberation" />
-  <img src="https://img.shields.io/badge/ABOLITION-NOT%20REFORM-b71c1c?style=for-the-badge&labelColor=000000" alt="Abolition not reform" />
-  <img src="https://img.shields.io/badge/EAT%20THE%20RICH-PLANT--BASED-b71c1c?style=for-the-badge&labelColor=000000" alt="Eat the rich (plant-based)" />
+  <img src="https://img.shields.io/badge/GO-VEGAN-b71c1c?style=for-the-badge&labelColor=000000" alt="Go vegan" />
   <img src="https://img.shields.io/badge/SOLIDARITY-FOREVER-b71c1c?style=for-the-badge&labelColor=000000" alt="Solidarity forever" />
 </p>
 
@@ -19,17 +18,17 @@
   <img src="assets/kill-counter.svg" width="100%" alt="Live counter: land animals killed for food since you opened this page (~2,537 per second)" />
 </p>
 
-### WHOAMI
+### About me
 
 ```ts
 const steven = {
   role: "Full-stack engineer for the movement",
-  position: "abolitionist — not 'humane' meat, not bigger cages, empty cages",
+  belief: "animals deserve lives free from exploitation",
   volunteering: "Vegan Hacktivists — sanctuary software 🐐",
 };
 ```
 
-### JOIN THE FIGHT
+### Get involved
 
 | | |
 |---|---|
